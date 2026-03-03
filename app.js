@@ -5,7 +5,7 @@
 const formatPrice = (price) => price.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 
 // Telefone do restaurante para redirecionamento do pedido (Substitua pelo real)
-const WHATSAPP_NUMBER = "5511999999999"; 
+const WHATSAPP_NUMBER = "5511965669096"; 
 
 const menuItems = [
     { id: 1, name: 'Smash Paulistano', desc: 'Duas carnes 90g na chapa bem quente, queijo prato derretido, maionese da casa no pão brioche.', price: 32.90, category: 'beef', tags: ['bestseller'] },
@@ -422,4 +422,5 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Expoe função para handlers inline do carrinho
+
 window.updateQty = updateQty;
